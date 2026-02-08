@@ -1,35 +1,41 @@
-@import './base.css';
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+:root {
+  --font-heading: 'Barlow', 'Trebuchet MS', sans-serif;
+  --font-body: 'DM Sans', 'Segoe UI', sans-serif;
+  --ink: #11243f;
+  --muted: #516179;
+  --accent: #146c72;
+  --line: #d6d8d8;
+  --public: #18705a;
+  --public-ink: #114738;
+  --warning: #cb7f1c;
+  --warning-ink: #834d0e;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  line-height: 1.45;
+  background:
+    radial-gradient(circle at 15% 5%, rgba(229, 144, 72, 0.2), transparent 32%),
+    radial-gradient(circle at 95% 20%, rgba(45, 154, 140, 0.2), transparent 30%),
+    linear-gradient(165deg, #f4eee4 0%, #eaf2f2 46%, #e8edf5 100%);
+}
 
 #app {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  font-weight: normal;
-}
-
-a,
-.green {
-  text-decoration: none;
-  color: hsla(160, 100%, 37%, 1);
-  transition: 0.4s;
-  padding: 3px;
-}
-
-@media (hover: hover) {
-  a:hover {
-    background-color: hsla(160, 100%, 37%, 0.2);
-  }
-}
-
-@media (min-width: 1024px) {
-  body {
-    display: flex;
-    place-items: center;
-  }
-
-  #app {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    padding: 0 2rem;
-  }
+  width: min(1240px, calc(100% - 2rem));
+  margin: 1rem auto 2.25rem;
 }
